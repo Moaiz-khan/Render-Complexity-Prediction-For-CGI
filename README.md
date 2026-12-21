@@ -80,8 +80,8 @@ project-eris/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/project-eris.git
-cd project-eris
+git clone https://github.com/Moaiz-khan/Render-Complexity-Prediction-For-CGI.git
+cd Render-Complexity-Prediction-For-CGI
 
 # 2. Create virtual environment
 python -m venv eris-env
